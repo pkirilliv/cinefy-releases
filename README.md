@@ -1,2 +1,2 @@
-# cinefy-releases
+# Сinefy-releases
 Cinefy APK releases
